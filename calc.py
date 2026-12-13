@@ -45,4 +45,3 @@ if grade == "D":
     print("Aloo thoda kaccha reh gaya. Next time pakka.")
 if grade == "F (Fail)":
     print("Brotato, you've been mildly deep-fried. LOCK IN.")
-#testing git change detection!
