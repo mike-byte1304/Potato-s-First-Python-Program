@@ -1,3 +1,6 @@
+
+# YOOO My first python project, experimenting with variables, operators and arithmetic! It took me around ~30mins for the raw base, then another 30 mins for refinements and I couldn't decide on what to write for each grade lol
+
 intro = "Yo wsg. This is a percentage calculator for students to calculate their percentage in exams, specifically for CBSE Board students. Enjoy pookies! :)"
 print(intro)
 
